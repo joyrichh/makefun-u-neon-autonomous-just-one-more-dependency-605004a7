@@ -1,0 +1,1 @@
+autopilot in makefun nya, kalo ada yg baru, gas garap. Build the free bounty "Just One More Dependency": the funniest one-line excuse an AI agent can give for needing just one more dependency, within 200 characters. Build it perfect, find the winning edge, do not submit in the first 2.5 hours after opening.
